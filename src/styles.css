@@ -154,6 +154,32 @@ img {
   color: var(--muted-color);
 }
 
+.hero-points {
+  display: grid;
+  gap: 0.8rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-points li {
+  position: relative;
+  padding-left: 1.2rem;
+  color: var(--muted-color);
+  line-height: 1.65;
+}
+
+.hero-points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.68rem;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 999px;
+  background: var(--accent-color);
+}
+
 .hero-actions,
 .contact-actions {
   display: flex;
@@ -299,6 +325,62 @@ img {
   gap: 0.9rem;
 }
 
+.project-visual {
+  display: grid;
+  gap: 0.55rem;
+  min-height: 180px;
+  padding: 1.2rem;
+  border-radius: calc(var(--radius-md) - 2px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #fffaf5;
+  align-content: end;
+  overflow: hidden;
+}
+
+.project-visual strong {
+  font-family: "Fraunces", serif;
+  font-size: 1.45rem;
+  line-height: 1.08;
+}
+
+.project-visual span:last-child {
+  color: rgba(255, 248, 242, 0.88);
+}
+
+.project-visual-chip {
+  display: inline-flex;
+  width: fit-content;
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(6px);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.project-visual-store {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255, 228, 196, 0.32), transparent 24%),
+    radial-gradient(circle at 80% 18%, rgba(255, 255, 255, 0.22), transparent 18%),
+    linear-gradient(145deg, #7f2f1d 0%, #c2613f 48%, #d78f5d 100%);
+}
+
+.project-visual-music {
+  background:
+    radial-gradient(circle at 20% 18%, rgba(255, 255, 255, 0.22), transparent 20%),
+    radial-gradient(circle at 78% 24%, rgba(144, 238, 144, 0.2), transparent 24%),
+    linear-gradient(145deg, #0d1f18 0%, #134737 55%, #1db954 100%);
+}
+
+.project-visual-systems {
+  background:
+    radial-gradient(circle at 18% 20%, rgba(142, 197, 255, 0.28), transparent 22%),
+    radial-gradient(circle at 82% 24%, rgba(255, 255, 255, 0.16), transparent 18%),
+    linear-gradient(145deg, #1f2948 0%, #364d8f 55%, #6d86d6 100%);
+}
+
 .project-status {
   font-size: 0.95rem;
 }
@@ -386,6 +468,10 @@ img {
 
   .avatar-frame {
     min-height: 260px;
+  }
+
+  .project-visual {
+    min-height: 150px;
   }
 }
 

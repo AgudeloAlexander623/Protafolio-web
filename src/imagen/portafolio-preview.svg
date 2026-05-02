@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Vista previa del portafolio de Jessid Alexander Agudelo Herrera</title>
+  <desc id="desc">
+    Tarjeta de vista previa con el nombre de Jessid Alexander Agudelo Herrera y una referencia a proyectos,
+    backend, APIs y arquitectura.
+  </desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9f5ef" />
+      <stop offset="100%" stop-color="#f0e1cd" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c2613f" />
+      <stop offset="100%" stop-color="#8a3f26" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="160" cy="120" r="110" fill="#d88f6a" fill-opacity="0.22" />
+  <circle cx="1040" cy="120" r="90" fill="#8fa98e" fill-opacity="0.18" />
+  <circle cx="1040" cy="520" r="140" fill="#c2613f" fill-opacity="0.12" />
+  <rect x="72" y="72" width="1056" height="486" rx="38" fill="#fffaf2" fill-opacity="0.82" stroke="#c9b7a6" />
+  <rect x="110" y="118" width="148" height="36" rx="18" fill="#f4e0d5" />
+  <text x="184" y="142" fill="#8a3f26" font-size="18" font-family="Arial, sans-serif" font-weight="700" text-anchor="middle">
+    PORTAFOLIO
+  </text>
+  <text x="110" y="235" fill="#1f1a17" font-size="62" font-family="Georgia, serif" font-weight="700">
+    Jessid Alexander
+  </text>
+  <text x="110" y="300" fill="#1f1a17" font-size="62" font-family="Georgia, serif" font-weight="700">
+    Agudelo Herrera
+  </text>
+  <text x="110" y="368" fill="#5f564f" font-size="28" font-family="Arial, sans-serif">
+    Desarrollo web, backend, APIs y arquitectura
+  </text>
+  <text x="110" y="410" fill="#5f564f" font-size="28" font-family="Arial, sans-serif">
+    con enfoque práctico en proyectos personales.
+  </text>
+  <rect x="110" y="458" width="214" height="50" rx="25" fill="url(#accent)" />
+  <text x="217" y="490" fill="#fff8f2" font-size="21" font-family="Arial, sans-serif" font-weight="700" text-anchor="middle">
+    Ver proyectos
+  </text>
+  <g transform="translate(760 158)">
+    <rect width="278" height="112" rx="24" fill="#fff" fill-opacity="0.66" />
+    <text x="28" y="42" fill="#8a3f26" font-size="18" font-family="Arial, sans-serif" font-weight="700">
+      PROYECTOS
+    </text>
+    <text x="28" y="76" fill="#1f1a17" font-size="28" font-family="Georgia, serif" font-weight="700">
+      E-commerce
+    </text>
+    <text x="28" y="102" fill="#5f564f" font-size="17" font-family="Arial, sans-serif">
+      Music app · OS simulator
+    </text>
+  </g>
+  <g transform="translate(705 316)">
+    <rect width="333" height="156" rx="28" fill="url(#accent)" />
+    <text x="34" y="54" fill="#fff8f2" font-size="18" font-family="Arial, sans-serif" font-weight="700">
+      ENFOQUE
+    </text>
+    <text x="34" y="96" fill="#fff8f2" font-size="34" font-family="Georgia, serif" font-weight="700">
+      Backend
+    </text>
+    <text x="34" y="132" fill="#fff8f2" font-size="22" font-family="Arial, sans-serif">
+      APIs · Arquitectura · Lógica
+    </text>
+  </g>
+</svg>
