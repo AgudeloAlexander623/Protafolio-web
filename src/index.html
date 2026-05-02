@@ -7,6 +7,13 @@
       name="description"
       content="Portafolio web personal para presentar perfil profesional, proyectos y canales de contacto."
     />
+    <meta name="theme-color" content="#f5ecde" />
+    <meta property="og:title" content="Portafolio Web | Jessid Alexander Agudelo Herrera" />
+    <meta
+      property="og:description"
+      content="Perfil profesional, habilidades, proyectos y canales de contacto de Jessid Alexander Agudelo Herrera."
+    />
+    <meta property="og:type" content="website" />
     <title>Portafolio Web | Jessid Alexander Agudelo Herrera</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,9 +24,10 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <div class="page-shell">
       <header class="hero">
-        <nav class="navbar">
+        <nav class="navbar" aria-label="Navegacion principal">
           <a class="brand" href="#inicio">Jessid Alexander</a>
           <div class="nav-links">
             <a href="#sobre-mi">Sobre mi</a>
@@ -48,7 +56,7 @@
             <div class="avatar-frame">
               <img
                 class="profile-photo"
-                src="./imagen/WhatsApp Image 2026-03-22 at 11.30.42 PM.jpeg"
+                src="./imagen/perfil-jessid-alexander.jpeg"
                 alt="Foto de Jessid Alexander Agudelo Herrera"
               />
             </div>
@@ -64,7 +72,7 @@
         </section>
       </header>
 
-      <main>
+      <main id="contenido">
         <section class="section about-section" id="sobre-mi">
           <div class="section-heading">
             <p class="section-tag">Sobre mi</p>
@@ -104,38 +112,51 @@
         <section class="section projects-section" id="proyectos">
           <div class="section-heading">
             <p class="section-tag">Proyectos</p>
-            <h2>Espacio para destacar proyectos completos que demuestren tu nivel.</h2>
+            <h2>Proyectos personales que muestran mi proceso, practica y crecimiento tecnico.</h2>
           </div>
 
           <div class="projects-grid">
             <article class="project-card">
               <span class="project-number">01</span>
-              <h3>Proyecto destacado</h3>
+              <h3>Tienda de teclados y perifericos</h3>
               <p>
-                Aqui puedes explicar el problema, la solucion aplicada, la logica
-                del sistema y las tecnologias utilizadas.
+                Proyecto personal en desarrollo enfocado en una tienda web de perifericos.
+                Actualmente trabaja la base del frontend con HTML, CSS, JavaScript y
+                Bootstrap, mientras el backend se encuentra planeado con Node.js,
+                PHP y MySQL para el manejo de APIs y conexion con base de datos.
               </p>
-              <span class="project-stack">Frontend · Backend · Base de datos</span>
+              <span class="project-stack">HTML · CSS · JavaScript · Bootstrap</span>
+              <p class="project-status">Estado actual: desarrollo activo y estructura lista para seguir creciendo.</p>
+              <div class="project-actions">
+                <a
+                  class="button button-secondary"
+                  href="https://github.com/AgudeloAlexander623/Tienda_de_teclados_perofericos"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver en GitHub
+                </a>
+              </div>
             </article>
 
             <article class="project-card">
               <span class="project-number">02</span>
-              <h3>Plataforma o sistema web</h3>
+              <h3>Proximo proyecto</h3>
               <p>
-                Ideal para mostrar proyectos donde integras interfaz, logica de
-                negocio, servicios y estructura tecnica del sistema.
+                Este espacio queda listo para agregar otro proyecto real con su
+                problema, solucion aplicada, stack y enlace al repositorio.
               </p>
-              <span class="project-stack">API · Arquitectura · Sistema web</span>
+              <span class="project-stack">Repositorio · Stack · Resultado</span>
             </article>
 
             <article class="project-card">
               <span class="project-number">03</span>
-              <h3>Solucion full stack</h3>
+              <h3>Proximo proyecto</h3>
               <p>
-                Tambien puedes usar este bloque para proyectos mas tecnicos con
-                autenticacion, integraciones, paneles o procesos de negocio.
+                Puedes usar este bloque para mostrar otro desarrollo personal,
+                practica tecnica o sistema mas completo cuando lo tengas listo.
               </p>
-              <span class="project-stack">Full Stack · APIs · Clean Code</span>
+              <span class="project-stack">Frontend · Backend · Base de datos</span>
             </article>
           </div>
         </section>
@@ -184,18 +205,20 @@
               <a class="button button-primary" href="mailto:agudeloalexander623@gmail.com">
                 Enviar email
               </a>
-              <a class="button button-secondary" href="https://wa.me/573242952915" target="_blank" rel="noreferrer">
+              <a class="button button-secondary" href="https://wa.me/573242952915" target="_blank" rel="noopener noreferrer">
                 Escribir por WhatsApp
               </a>
-              <a class="button button-secondary" href="https://github.com/AgudeloAlexander623" target="_blank" rel="noreferrer">
+              <a class="button button-secondary" href="https://github.com/AgudeloAlexander623" target="_blank" rel="noopener noreferrer">
                 Ver GitHub
               </a>
             </div>
           </div>
         </section>
       </main>
-    </div>
 
-    <script src="./main.js"></script>
+      <footer class="site-footer">
+        <p>Jessid Alexander Agudelo Herrera · Portafolio personal · 2026</p>
+      </footer>
+    </div>
   </body>
 </html>

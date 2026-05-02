@@ -34,7 +34,23 @@ body {
     linear-gradient(180deg, #f9f5ef 0%, #f5ecde 100%);
 }
 
-body::selection {
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 20;
+  padding: 0.85rem 1.1rem;
+  border-radius: 999px;
+  background: var(--accent-dark);
+  color: #fff8f2;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+::selection {
   background: rgba(194, 97, 63, 0.2);
 }
 
@@ -283,6 +299,17 @@ img {
   gap: 0.9rem;
 }
 
+.project-status {
+  font-size: 0.95rem;
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 0.35rem;
+}
+
 .project-stack {
   display: inline-flex;
   width: fit-content;
@@ -315,6 +342,13 @@ img {
 .contact-card {
   display: grid;
   gap: 0.5rem;
+}
+
+.site-footer {
+  padding: 1rem 0 0;
+  color: var(--muted-color);
+  font-size: 0.95rem;
+  text-align: center;
 }
 
 @media (max-width: 960px) {

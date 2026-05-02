@@ -28,7 +28,10 @@ This project was created as an initial portfolio base to present my profile, ski
 - Se agregaron enlaces funcionales de contacto por correo y WhatsApp.
 - Se agrego enlace al perfil de GitHub.
 - Se inserto la foto de perfil en la tarjeta principal del hero.
-- Se dejo una capa basica de bloqueo de copia en `src/main.js`, entendiendo que no representa una proteccion real del codigo fuente.
+- Se mejoro la estructura semantica con navegacion accesible y enlace para saltar al contenido.
+- Se limpiaron restricciones del frontend que afectaban la experiencia de usuario.
+- Se actualizaron metadatos basicos para mejorar presentacion y despliegue.
+- Se normalizo el nombre de la imagen de perfil para facilitar mantenimiento.
 
 ## Estructura Actual
 
@@ -37,9 +40,8 @@ This project was created as an initial portfolio base to present my profile, ski
 ├── README.md
 └── src
     ├── imagen
-    │   └── WhatsApp Image 2026-03-22 at 11.30.42 PM.jpeg
+    │   └── perfil-jessid-alexander.jpeg
     ├── index.html
-    ├── main.js
     └── styles.css
 ```
 
@@ -59,5 +61,5 @@ El proyecto se encuentra en una fase base funcional. Ya cuenta con identidad vis
 - Agregar proyectos reales con descripciones claras.
 - Incluir stack tecnologico por proyecto.
 - Incorporar enlaces a demos o repositorios.
+- Agregar un enlace directo al CV o hoja de vida.
 - Ajustar textos finales para una presentacion mas solida.
-- Revisar si conviene mantener o suavizar las restricciones de copia del frontend.
